@@ -90,6 +90,10 @@ contributions:
       - "0x0074CABB"
       - "bug_016:fallback_call_v10"
       - "0x0074CB1E"
+      # BUG-018 — the hkpGroupFilter constructor's thunk every ray cast calls, found by signature
+      # (m2_physics.h); hooked on v1.0-code builds only, where its body runs in the SecuROM interpreter.
+      - "bug_018:group_filter_ctor_v10"
+      - "0x006AEF70"
       # FEATURE-003 — winch magnet chain visual (seed form). Owns both the Havok-chain hook and
       # the AttachCargoToWinch Lua cfunc so the probe can be disabled independently without
       # losing winch telemetry. See verification/FEATURE-003.md.
