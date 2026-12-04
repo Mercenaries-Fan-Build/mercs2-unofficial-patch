@@ -12,10 +12,10 @@
 #
 # Pin values. Bump these when upgrading. The sha256 of each asset is pinned so a mutated
 # release cannot slip in silently; the script hard-fails on mismatch.
-SDK_VERSION="v0.6.1"
-SDK_HEADERS_SHA256="ef781cdc1665f439f86d1dd53afea106e8517af0446d963bf7b3b2298388787b"
-SDK_IMPLIB_SHA256="a387cbf35b06632d971d38f5e672b5843529bf4ffb147464ebb91bd5bdbd2abf"
-SDK_RUNTIME_SHA256="b5e56dd76ec33904a30c620b74f1de187ed665e0bc304176dfde0696bb6fabb3"
+SDK_VERSION="v0.6.5"
+SDK_HEADERS_SHA256="a03d7a5394f44bf3667e289b19a88bb9413e2986b374fa1bae6124d44a8678a4"
+SDK_IMPLIB_SHA256="d1d58211b58fa8122b69cef39f2f88a157b9814910e4173fe759507c661c5705"
+SDK_RUNTIME_SHA256="cb7ad53c83c32fff9a3ff674c9d5a06fc99020410cc1e54b9b3a62a1b01fed4e"
 
 set -euo pipefail
 
